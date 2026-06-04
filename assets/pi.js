@@ -54,7 +54,7 @@
         <div class="controls">
           <button class="btn" id="pi-1">扔 1 镖</button>
           <button class="btn" id="pi-100">扔 100 镖</button>
-          <button class="btn secondary" id="pi-stream">扔到护具达 1 万 😎</button>
+          <button class="btn secondary" id="pi-stream">扔到 1 万 😎</button>
           <button class="btn ghost" id="pi-reset">重置</button>
         </div>
 
@@ -134,7 +134,7 @@
       state.points = []; state.series = [];
       state.flying = []; state.streaming = false;
       state.targetN = null;
-      streamBtn.textContent = '扔到护具达 1 万 😎';
+      streamBtn.textContent = '扔到 1 万 😎';
       render();
     }
 
@@ -265,7 +265,7 @@
         if (state.targetN && state.n >= state.targetN) {
           state.streaming = false;
           state.targetN = null;
-          streamBtn.textContent = '扔到护具达 1 万 😎';
+          streamBtn.textContent = '扔到 1 万 😎';
         }
       }
     }
@@ -282,7 +282,7 @@
       } else {
         state.streaming = false;
         state.targetN = null;
-        streamBtn.textContent = '扔到护具达 1 万 😎';
+        streamBtn.textContent = '扔到 1 万 😎';
       }
     });
 
