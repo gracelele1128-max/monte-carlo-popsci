@@ -61,4 +61,4 @@ monte-carlo-popsci/
 
 ## License
 
-MIT
+ Grace Le
